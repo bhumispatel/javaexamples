@@ -43,3 +43,4 @@ bin/
 .DS_Store
 /.idea/copilot.data.migration.agent.xml
 /.idea/copilot.data.migration.edit.xml
+/.idea/
